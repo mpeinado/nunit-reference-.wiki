@@ -6,4 +6,5 @@
 
 ## Int Test
 `Assert.That(3, Is.TypeOf<int>(), "1 is not of type int");`
+
 `Assert.That(7, Is.GreaterThan(0) , "ClientID can't be less than 0");`
