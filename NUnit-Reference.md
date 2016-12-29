@@ -1,3 +1,8 @@
+
+
+## References
+[NUnit Constraint Model](https://github.com/nunit/docs/wiki/Constraint-Model)
+
 ## String Test
 `Assert.That("car", Is.TypeOf<string>(), "car is not of type string");`
 
