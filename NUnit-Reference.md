@@ -6,7 +6,7 @@
 ## String Test
 `Assert.That("car", Is.TypeOf<string>(), "car is not of type string");`
 
-`Assert.That(string.IsNullOrEmpty("car"), "car can't be empty");`
+`Assert.That(!string.IsNullOrEmpty("car"), "car can't be empty");`
 
 
 ## Int Test
