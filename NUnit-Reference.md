@@ -13,3 +13,5 @@
 `Assert.That(3, Is.TypeOf<int>(), "3 is not of type int");`
 
 `Assert.That(7, Is.GreaterThan(0) , "7 can't be less than 0");`
+
+`Assert.That(1, Is.EqualTo(1), "1 should be equal to 1");`
